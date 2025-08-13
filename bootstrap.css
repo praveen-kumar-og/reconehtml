@@ -1,0 +1,15 @@
+.wrap-left{
+background-color: blue;
+height: 97vh;
+}
+.wrap-right{
+    background-image: url("./images/pleasant\ wallpaper.jpg");
+}
+@media only screen and (max-width:600px){
+    .wrap-left{
+background-color: red;
+}
+.wrap-right{
+    background-image: url("./images/road\ wallpaper.jpg");
+}
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <input type="text" id="value" placeholder="enter values"/>
+        <input type="text" id="values" placeholder="enter values">
+        <h1 id="data"></h1>
+        <button onclick="add()">add</button>
+        <button onclick="sub()">sub</button>
+        <Button onclick="mul()">mul</Button>
+        <button onclick="div()">div</button>
+        <button onclick="mol()">moll</button>
+        <button onclick="pow()">pow</button>
+        <script>
+            function add(){
+                let a= document.getElementById("value").value
+                let b=document.getElementById("values").value
+                let c=parseInt(a)+parseInt(b)
+                console.log(c);
+                document.getElementById("data").textContent=c
+            }
+             function sub(){
+                let a= document.getElementById("value").value
+                let b=document.getElementById("values").value
+                let c=parseInt(a)-parseInt(b)
+                console.log(c);
+                document.getElementById("data").textContent=c
+            }
+             function mul(){
+                let a= document.getElementById("value").value
+                let b=document.getElementById("values").value
+                let c=parseInt(a)*parseInt(b)
+                console.log(c);
+                document.getElementById("data").textContent=c
+            }
+             function div(){
+                let a= document.getElementById("value").value
+                let b=document.getElementById("values").value
+                let c=parseInt(a)/parseInt(b)
+                console.log(c);
+                document.getElementById("data").textContent=c
+            }
+             function mol(){
+                let a= document.getElementById("value").value
+                let b=document.getElementById("values").value
+                let c=parseInt(a)% parseInt(b)
+                console.log(c);
+                document.getElementById("data").textContent=c
+            }
+             function pow(){
+                let a= document.getElementById("value").value
+                let b=document.getElementById("values").value
+                let c=parseInt(a)**parseInt(b)
+                console.log(c);
+                document.getElementById("data").textContent=c
+            }
+        </script>
+    </body>
+</html>

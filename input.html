@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <input type="text" id="input1" placeholder="enter values"/>
+        <input type="text" id="input2" placeholder="enter name"/>
+        <h2 id="input3"></h2>
+        <button onclick="values()">ADD</button>
+        <script>
+            function values(){
+            let a= document.getElementById("input1").value
+            let b= document.getElementById("input2").value
+            let c=parseInt(a)+parseInt(b)
+            console.log(c);
+            document.getElementById("input3").textContent=c
+            }
+        </script>
+    </body>
+</html>

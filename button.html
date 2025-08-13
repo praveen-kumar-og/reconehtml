@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+<html>
+    <head></head>
+    <body>
+        <button onclick="check1()">current date</button>
+        <button onclick="check2()">past date</button>
+        <button onclick="check3()">difference</button>
+        <h1 id="display"></h1>
+<script>
+    
+    function check1(){
+        let a=new Date()
+        document.getElementById("display").textContent=a
+    }
+    function check2(){
+        let b=new Date()
+        b.setDate("22")
+        document.getElementById("display").textContent=b
+    }
+    function check3(){
+        let c=b-a
+        console.log(c);
+        document.getElementById("display").textContent=c
+    }
+</script>
+    </body>
+    </html>

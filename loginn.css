@@ -1,0 +1,14 @@
+table{
+    height:300px;
+    width:400px;
+}
+table,td,th{
+border: 2px solid black;
+
+}
+td{
+    background-color: aliceblue;
+}
+th{
+    background-color: aqua;
+}

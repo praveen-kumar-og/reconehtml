@@ -1,0 +1,144 @@
+.col-7{
+    background-color: #4284F3;
+    height: 100vh;
+}
+
+.t{
+    color:#FFFFFF;
+    margin-left: 100px;
+    margin-top: 130px;
+}
+.o{
+    margin-left: 75px;
+
+}
+.l{
+    color: #FFFFFF;
+    margin-left: 100px;
+    margin-top: 15vh;
+        font-size: 30px;
+}
+.sen{
+    margin-left: 55px;
+    margin-top: 10vh;
+   font-size: 35px;
+   font-family: Poppins;
+}
+.sin{
+    color: hsl(0, 0%, 65%);
+    margin-left: 55px;
+}
+.sam{
+    margin-left:55px;
+        padding: 15px 5px;
+}
+.sam:hover{
+    outline:none;
+    border-left: 6px solid #4284F3;
+}
+.sid{
+        padding: 15px 5px;
+        outline-color: #4284F3;
+
+}
+.sid:hover{
+    outline:none;
+    border-left: 6px solid #4284F3;
+}
+.em{
+    margin-top: 20px;
+    margin-left: 53px;
+        padding: 15px 5px;
+                outline-color: #4284F3;
+}
+.em:hover{
+    outline:none;
+    border-left: 6px solid #4284F3;
+}
+.im{
+        padding: 15px 5px;
+                outline-color: #4284F3;
+}
+.im:hover{
+    outline:none;
+    border-left: 6px solid #4284F3;
+}
+.me{
+        margin-top: 20px;
+    margin-left: 53px;
+        padding: 15px 5px;
+        outline-color: #4284F3;
+}
+.me:hover{
+    outline:none;
+    border-left: 6px solid #4284F3;
+}
+.fo{
+        padding: 15px 5px;
+        outline-color: #4284F3;
+}
+.fo:hover{
+    outline:none;
+    border-left: 6px solid #4284F3;
+}
+.fe{
+        margin-top: 20px;
+    margin-left: 53px;
+          width: 64%;
+        padding: 15px 5px;
+        outline-color: #4284F3;
+}
+.fe:hover{
+    outline:none;
+    border-left: 6px solid #4284F3;
+}
+.he{
+        margin-top: 20px;
+    margin-left: 53px;
+        padding: 15px 5px;
+}
+.he:hover{
+    outline:none;
+    border-left: 6px solid #4284F3;
+}
+.hi{
+    padding: 15px 5px;
+    outline-color: #4284F3;
+}
+.hi:hover{
+    outline:none;
+    border-left: 6px solid #4284F3;
+}
+.de{
+     margin-top: 20px;
+    margin-left: 53px;
+    outline-color: #4284F3;
+}
+.de:hover{
+    background-color: #4284F3;
+}
+.po{
+        margin-top: 20px;
+    margin-left: 53px;
+    background-color: #4284F3;
+    padding: 15px 60px;
+    outline-color: #FFFFFF;
+     border-radius: 10px;
+     border-color: #4284F3;
+     
+}
+.po:hover{
+    background-color: aliceblue;
+    border-color: black;
+}
+.pe{
+    margin-left: 23px;
+    padding: 15px 60px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    border-color: #4284F3;
+}
+.pe:hover{
+    background-color: #b4d0ff;
+    border-color: black;
+}

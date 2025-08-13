@@ -1,0 +1,14 @@
+.wrap{
+    display: flex;
+    /* justify-content: space-around; */
+    background-color: aliceblue;
+    gap: 65px;
+}
+.sim{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: beige;
+    width: 180px;
+    height: 62vh;
+}
